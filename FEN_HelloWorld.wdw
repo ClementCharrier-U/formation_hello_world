@@ -51,8 +51,9 @@ window :
      type_code : 4
      p_codes :
       -
-        code : |1+
+        code : |1-
          infoavecDelai(1000,"Hello !")
+         //Test
         type : 18
       -
         type : 161
